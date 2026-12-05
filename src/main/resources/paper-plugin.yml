@@ -1,0 +1,4 @@
+name: GercekSunucuHataAnaliz
+version: '2.0'
+main: com.sunucu.hatakontrol.AnaSinif
+api-version: '1.21'
